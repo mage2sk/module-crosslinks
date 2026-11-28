@@ -6,6 +6,8 @@ The replacement runs in PHP through plugins on `Magento\Catalog\Helper\Output` a
 
 Product page: [kishansavaliya.com/magento-2-crosslinks.html](https://kishansavaliya.com/magento-2-crosslinks.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Crosslinks demo](docs/images/demo.gif)
 
 ## Features
